@@ -4,6 +4,6 @@
 
 ## Εφαρμογές
 
-- **Flashcards** – Κάρτες μελέτης και αυτοαξιολόγησης.
+- **Flashcards** https://bmakri.github.io/MakriLab/Flashcards/) – Κάρτες μελέτης και αυτοαξιολόγησης.
 - **EduSheet** – Δημιουργία φύλλων εργασίας.
 - **EduScenario** – Σχεδιασμός διδακτικών σεναρίων.
