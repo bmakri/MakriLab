@@ -1,4 +1,4 @@
-# MyMaths Flashcards
+# Flashcards
 
 **Έκδοση 1.1.2**
 
