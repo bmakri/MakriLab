@@ -36,6 +36,21 @@ html.compact h1{font-size:20px}}
 #face:hover{background:#c8dcef}
 #face.is-answer{background:#e8f3e9;color:#315b3b;border-color:#b3d0b8}
 #face.is-answer:hover{background:#dceedd}#side.is-answer{color:#376343}
+/* Συλλογές καρτών */
+#manager{padding:16px 18px}
+#manager h2{margin:0 0 12px}
+.collection-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+.collection-row+.collection-row{margin-top:10px}
+.collection-row label{margin:0;min-width:0;max-width:100%;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.collection-row button{margin:0;padding:7px 12px}
+.collection-row input,.collection-row select{min-width:0;max-width:100%}
+#file{width:280px;padding:4px}
+#status:empty{display:none}
+@media(max-width:520px){
+ #manager{padding:12px}
+ .collection-row button{padding:8px;font-size:14px}
+ .collection-row{gap:7px}
+}
 </style>
 <main>
 <header>
@@ -45,17 +60,25 @@ html.compact h1{font-size:20px}}
 
 <section id="manager">
 	<h2>Συλλογές καρτών</h2>
+	<div class="collection-row">
 	<label>Ενεργή συλλογή <select id="collections"></select></label>
+	</div>
+	<div class="collection-row">
 	<label>Τίτλος νέας συλλογής <input id="name" placeholder="Τίτλος"></label>
+	</div>
+	<div class="collection-row">
 	<label>Αρχείο CSV <input id="file" type="file" accept=".csv,text/csv"></label>
 	<button id="import">Εισαγωγή</button>
 	<button id="remove">Διαγραφή συλλογής</button>
+	</div>
+	<div class="collection-row">
 	<label>Μορφή εξαγωγής <select id="mode">
 	<option value="standard">Κανονική (Standard)</option>
 	<option value="compact">Συμπαγής (Compact)</option>
 	</select>
 	</label>
 	<button id="export">Εξαγωγή HTML</button>
+	</div>
 	<p id="status" role="status"></p>
 </section>
 
